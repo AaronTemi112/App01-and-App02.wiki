@@ -7,6 +7,9 @@
 ## The app will prompt you to enter your height in meters:
 ![image](https://user-images.githubusercontent.com/114832186/222736053-5d7afa68-eeaa-4622-b819-b68162c789e9.png)
 
+## If the user types an invalid number/letter, the program will stop:
+![image](https://user-images.githubusercontent.com/114832186/222740252-f9fd53df-3fb4-4b33-a349-b1d06b5eabc0.png)
+
 ## After, you will be prompted to enter your weight in kilograms:
 
 ![image](https://user-images.githubusercontent.com/114832186/222736361-07cb66bd-8e98-4f4e-8c1c-34b8d9d53c01.png)
