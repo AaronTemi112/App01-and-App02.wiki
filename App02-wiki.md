@@ -7,8 +7,6 @@
 ## The app will prompt you to enter your height in meters:
 ![image](https://user-images.githubusercontent.com/114832186/222736053-5d7afa68-eeaa-4622-b819-b68162c789e9.png)
 
-## If the user types an invalid number/letter, the program will stop:
-![image](https://user-images.githubusercontent.com/114832186/222740252-f9fd53df-3fb4-4b33-a349-b1d06b5eabc0.png)
 
 ## After, you will be prompted to enter your weight in kilograms:
 
@@ -19,6 +17,11 @@
 ![image](https://user-images.githubusercontent.com/114832186/222736724-e5e733a7-479a-42f7-83fa-58b8e0f0602b.png)
  
 In this case, the person in question is Class III Obese, and depending on the class, the app will bring up a message that tells you of the factors that may contribute to obesity, especially in BAME groups.
+
+## If the user types a key that isn't an option, the program will stop:
+
+![image](https://user-images.githubusercontent.com/114832186/222740731-7700b88d-28d1-4299-8f1e-ccc66cd6a305.png)
+
 
 ## Evaluation and improvements:
 
