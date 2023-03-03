@@ -11,7 +11,13 @@
 ## This is the menu page for the Apps, where you can choose which one to use (We will be using the Distance Converter app)
 ![image](https://user-images.githubusercontent.com/114832186/222708740-6deb48d7-6a64-401e-808d-39aa24a47247.png)
 
-## If the user enters a number other than 1 or 2, the app will display an "invalid input" message
+## If the user enters a number other than 1 or 2, the app will display an "invalid input" message:
+
 ![image](https://user-images.githubusercontent.com/114832186/222714602-31525f04-0625-474e-9872-a0680481c394.png)
+
+## After selecting a unit to convert to, if the user adds a random letter after the number that they wish to convert, the application will give an incorrect format message:
+
+![image](https://user-images.githubusercontent.com/114832186/222715538-319c0471-0dc1-4b3b-96e1-b0a55c93cb7b.png)
+
 
 
