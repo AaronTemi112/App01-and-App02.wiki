@@ -11,6 +11,11 @@
 
 ![image](https://user-images.githubusercontent.com/114832186/222736361-07cb66bd-8e98-4f4e-8c1c-34b8d9d53c01.png)
 
+## After you've entered your weight and height, the app will calculate your BMI, and put you into a BMI class:
+
+![image](https://user-images.githubusercontent.com/114832186/222736724-e5e733a7-479a-42f7-83fa-58b8e0f0602b.png)
+ 
+
 
 
 
