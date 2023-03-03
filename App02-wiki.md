@@ -29,5 +29,5 @@ In this case, the person in question is Class III Obese, and depending on the cl
 ### Another improvement could be an extension of the code to display more data related to Body Mass Index, which goes into far more detail regarding how some ethnic groups may be underestimated or overestimated in body fat calculations.
 ### Another improvement that could be done on this could be the comments that the app gives to the user in each weight class. The comments could be more detailed. This was a slight limitation because certain people would like to know more about where they stand in terms of BMI, and it would be a good feature to add more information immediately.
 ### Though the interface was straight forward, I could have possibly added code to make them more interesting, this could've been done by changing the colour scheme.
-### One last improvement could be done to the general abilities of the app, I 
+### One last improvement could be done to the general abilities of the app, there could have been extra things added to make it more enjoyable.
 
