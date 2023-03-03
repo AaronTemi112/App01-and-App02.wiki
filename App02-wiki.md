@@ -20,7 +20,7 @@ In this case, the person in question is Class III Obese, and depending on the cl
 ## Evaluation and improvements:
 
 ## The app could definitely benefit from using a wider range of units, this would make it suitable and easier to use for people who don't normally use Kg and feet as measurements.
-
 ## Another improvement could be an extension of the code to display more data related to Body Mass Index, which goes into far more detail regarding how some ethnic groups may be underestimated or overestimated in body fat calculations.
-## Another improvement would be the 
+## Another improvement that could be done on this could be the comments that the app gives to the user in each weight class. The comments could be more detailed.
+## One last improvement/extension could be the 
 
