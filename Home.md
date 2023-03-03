@@ -24,6 +24,7 @@
 ![image](https://user-images.githubusercontent.com/114832186/222722819-cb7de407-75ba-4a48-9c27-817857681a44.png)
 
 ## The app can convert any number to another unit, given that the ones available are chosen:
+### Examples:
 
 ![image](https://user-images.githubusercontent.com/114832186/222726243-a35303d9-d75f-43bc-b82a-a2936dc1d225.png)
 
