@@ -17,5 +17,10 @@
  
 In this case, the person in question is Class III Obese, and depending on the class, the app will bring up a message that tells you of the factors that may contribute to obesity, especially in BAME groups.
 
+## Evaluation and improvements:
 
+## The app could definitely benefit from using a wider range of units, this would make it suitable and easier to use for people who don't normally use Kg and feet as measurements.
+
+## Another improvement could be an extension of the code to display more data related to Body Mass Index, which goes into far more detail regarding how some ethnic groups may be underestimated or overestimated in body fat calculations.
+## Another improvement would be the 
 
