@@ -15,8 +15,7 @@
 
 ![image](https://user-images.githubusercontent.com/114832186/222736724-e5e733a7-479a-42f7-83fa-58b8e0f0602b.png)
  
-
-
+In this case, the person in question is Class III Obese, and depending on the class, the app will bring up a message that tells you of the factors that may contribute to obesity, especially in BAME groups.
 
 
 
