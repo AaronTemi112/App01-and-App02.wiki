@@ -11,3 +11,7 @@
 ## This is the menu page for the Apps, where you can choose which one to use (We will be using the Distance Converter app)
 ![image](https://user-images.githubusercontent.com/114832186/222708740-6deb48d7-6a64-401e-808d-39aa24a47247.png)
 
+## If the user enters a number other than 1 or 2, the app will display an "invalid input" message
+![image](https://user-images.githubusercontent.com/114832186/222714602-31525f04-0625-474e-9872-a0680481c394.png)
+
+
