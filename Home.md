@@ -26,7 +26,11 @@
 ## The app can convert any number to another unit, given that the ones available are chosen:
 ### Examples:
 
+## (Miles to feet)
+
 ![image](https://user-images.githubusercontent.com/114832186/222726243-a35303d9-d75f-43bc-b82a-a2936dc1d225.png)
+
+## (Feet to miles)
 
 ![image](https://user-images.githubusercontent.com/114832186/222727141-5ba7b321-79f0-4c0d-9e0d-5dea2a7b5480.png)
 
