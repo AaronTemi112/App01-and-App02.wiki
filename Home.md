@@ -35,5 +35,10 @@
 ![image](https://user-images.githubusercontent.com/114832186/222727141-5ba7b321-79f0-4c0d-9e0d-5dea2a7b5480.png)
 
 
+## Evaluation and improvements:
 
+### The app could have had more code to prevent any loopholes from occurring.
+### The app could have also had much more units to choose from, this is a slight limitation, especially for those who use imperial units.
+### A good extension for the app would be a small game for users to play, that lets them guess how many meters are in a kilometer, or any other unit.
+### The app could have benefited from using more switch statements at the very start. This would have made coding the application slightly less time consuming.
 
