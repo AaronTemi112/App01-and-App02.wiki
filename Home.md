@@ -41,4 +41,5 @@
 ### The app could have also had much more units to choose from, this is a slight limitation, especially for those who use imperial units.
 ### A good extension for the app would be a small game for users to play, that lets them guess how many meters are in a kilometer, or any other unit.
 ### The app could have benefited from using more switch statements at the very start. This would have made coding the application slightly less time consuming.
+### The app could also have a feature that lets you know the distance between two countries or cities (which would be in a list), and let you convert the distance to different units. This would be an interesting feature that could expand the abilities of the app. 
 
