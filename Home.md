@@ -4,10 +4,10 @@
 
 ### My interest in software engineering stems from me being intrigued by the nature of computing and how people are able to make things work, mainly computers, robots, software applications, and newer devices. Although I hadn't studied any computing related subjects in sixth form, I've had an interest in the computing community for a while, and enjoy discussing trending topics within the field. I decided to enroll on this course because I wanted to learn actual coding skills and languages, which would help make me a proficient software engineer. 
 
-##CO453 Lesson : Thursday 10:00 Nicholas
+## CO453 Lesson : Thursday 10:00 Nicholas
 ## Course work Assessment Part 1
 1. [App01: Distance Converter]()
 
-##This is the menu page for the Apps, where you can choose which one to use (We will be using the Distance Converter app)
+## This is the menu page for the Apps, where you can choose which one to use (We will be using the Distance Converter app)
 ![image](https://user-images.githubusercontent.com/114832186/222708740-6deb48d7-6a64-401e-808d-39aa24a47247.png)
 
