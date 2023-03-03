@@ -19,6 +19,9 @@
 
 ![image](https://user-images.githubusercontent.com/114832186/222715736-fa24e610-cc4f-4363-b911-5659b1dda986.png)
 
+## There are 4 choices to choose from, numbered 1 to 4, and the user has typed in 5. The app will now inform the user that this choice is invalid, and will prompt the user to select a number from 1 to 4.
+
+![image](https://user-images.githubusercontent.com/114832186/222722819-cb7de407-75ba-4a48-9c27-817857681a44.png)
 
 
 
